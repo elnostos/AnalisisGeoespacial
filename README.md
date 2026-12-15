@@ -23,6 +23,10 @@ Este repositorio contiene los archivos de Python utilizados en la realización d
 - Departamento Administrativo Nacional de Estadística (DANE)
 - Google Earth
 
+## Uso de inteligencia artificial
+
+Se usó un asistente de inteligencia artificial generativa (Claude, de Anthropic) como apoyo en la organización del código y la revisión de la redacción. El autor revisó todo el contenido.
+
 ---
 
 © 2026. Todos los derechos reservados.
