@@ -1,0 +1,14 @@
+distancia_estandar_m: 4091.90035485202
+elipse_semiejes_m: (np.float64(4741.830498774583), np.float64(3322.088035470882))
+cuadrantes_2018: (np.float64(882.3643724696356), np.float64(2.095686142865122e-178))
+cuadrantes_2019: (np.float64(974.3520843797087), np.float64(4.2245468177759296e-198))
+cuadrantes_2020: (np.float64(3837.912596401028), np.float64(0.0))
+ripley_G_p_min: 0.0
+ripley_F_p_min: 0.0
+ripley_K_p_min: 0.0
+ripley_L_p_min: 0.0
+dbscan_2018: (3, np.float64(0.4033400809716599))
+dbscan_2019: (3, np.float64(0.4008036162732295))
+dbscan_2020: (4, np.float64(0.2461439588688946))
+l_inhom_sobre_envolvente_viviendas: 1.0
+l_inhom_sobre_envolvente_binomial negativa: 1.0

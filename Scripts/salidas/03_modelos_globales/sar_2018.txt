@@ -1,0 +1,38 @@
+REGRESSION RESULTS
+------------------
+
+SUMMARY OF OUTPUT: MAXIMUM LIKELIHOOD SPATIAL LAG (METHOD = FULL)
+------------------------------------------------------------------------------------
+Data set            :     unknown
+Weights matrix      :       reina
+Dependent Variable  :  tasa_hurto                Number of Observations:         232
+Mean dependent var  :      2.8010                Number of Variables   :           5
+S.D. dependent var  :      2.0664                Degrees of Freedom    :         227
+Pseudo R-squared    :      0.5299
+Spatial Pseudo R-squared:  0.4950
+Log likelihood      :   -413.7396
+Sigma-square ML     :      2.0016                Akaike info criterion :     837.479
+S.E of regression   :      1.4148                Schwarz criterion     :     854.713
+
+------------------------------------------------------------------------------------
+            Variable     Coefficient       Std.Error     z-Statistic     Probability
+------------------------------------------------------------------------------------
+            CONSTANT        -1.42938         0.40777        -3.50534         0.00046
+      hurto_personas         0.20462         0.08594         2.38108         0.01726
+               viirs         0.02610         0.00914         2.85747         0.00427
+             estrato         0.49816         0.08691         5.73176         0.00000
+        W_tasa_hurto         0.40694         0.07531         5.40323         0.00000
+------------------------------------------------------------------------------------
+
+SPATIAL LAG MODEL IMPACTS
+Impacts computed using the 'simple' method.
+            Variable         Direct        Indirect          Total
+      hurto_personas         0.2046          0.1404          0.3450
+               viirs         0.0261          0.0179          0.0440
+             estrato         0.4982          0.3418          0.8400
+Impacts computed using the 'full' method.
+            Variable         Direct        Indirect          Total
+      hurto_personas         0.2124          0.1326          0.3450
+               viirs         0.0271          0.0169          0.0440
+             estrato         0.5171          0.3228          0.8400
+================================ END OF REPORT =====================================
