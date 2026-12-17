@@ -4,11 +4,9 @@
 
 Maestría en Ciencias–Estadística, Universidad Nacional de Colombia, sede Medellín
 
-Profesor: Edier Aristizábal
+**Profesor:** Edier Aristizábal
 
-**Autor:** Emilio Henao Bedoya
-
-Economista · Magíster en Estudios Socioespaciales
+**Autor:** Emilio Henao Bedoya · Economista · Magíster en Estudios Socioespaciales
 
 ---
 
