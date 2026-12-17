@@ -1,10 +1,13 @@
 # Escalas espaciales del hurto a residencia en Medellín: patrones de puntos, dependencia espacial y regresión geográficamente ponderada, 2018–2020
 
 **Trabajo del curso Análisis Geoespacial** 
-· Maestría en Ciencias–Estadística, Universidad Nacional de Colombia, sede Medellín
+
+Maestría en Ciencias–Estadística, Universidad Nacional de Colombia, sede Medellín
+
 Profesor: Edier Aristizábal
 
-**Autor:** Emilio Henao Bedoya ·
+**Autor:** Emilio Henao Bedoya
+
 Economista · Magíster en Estudios Socioespaciales
 
 ---
