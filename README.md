@@ -25,7 +25,7 @@ Este repositorio contiene los archivos de Python utilizados en la realización d
 
 ## Uso de inteligencia artificial
 
-Se usó un asistente de inteligencia artificial generativa (Claude, de Anthropic) como apoyo en la organización del código, la revisión de la redacción e integración con GitHub. El autor revisó todo el contenido.
+Se usó un asistente de inteligencia artificial generativa (Claude, de Anthropic) como apoyo en tres tareas: (1) la organización del código; (2) la revisión de la redacción, y (3) la organización del repositorio de GitHub. El autor revisó todo el contenido.
 
 ---
 
