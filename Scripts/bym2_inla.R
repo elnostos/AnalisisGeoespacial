@@ -62,6 +62,21 @@ for (y in c(2018, 2019, 2020)) {
   }
   mr0 <- moran_res(m0); mr1 <- moran_res(m1)
 
+  # Verificación y recálculo de CPO si hay fallas
+  cpo_check <- function(m, label) {
+    nfail <- sum(m$cpo$failure > 0)
+    cat(sprintf("  %s: cpo$failure > 0 en %d de %d observaciones\n", label, nfail, length(m$cpo$failure)))
+    if (nfail > 0) {
+      cat(sprintf("  %s: recalculando CPO con inla.cpo()...\n", label))
+      m <- inla.cpo(m)
+      nfail2 <- sum(m$cpo$failure > 0)
+      cat(sprintf("  %s: tras inla.cpo(), cpo$failure > 0 en %d observaciones\n", label, nfail2))
+    }
+    m
+  }
+  m0 <- cpo_check(m0, "NB")
+  m1 <- cpo_check(m1, "NB-BYM2")
+
   fx <- function(m, mod) {
     s <- m$summary.fixed
     data.frame(year = y, modelo = mod, termino = rownames(s),
@@ -77,6 +92,8 @@ for (y in c(2018, 2019, 2020)) {
   res$dic  <- ifelse(res$modelo == "NB", m0$dic$dic,  m1$dic$dic)
   res$waic <- ifelse(res$modelo == "NB", m0$waic$waic, m1$waic$waic)
   res$lcpo <- ifelse(res$modelo == "NB", -sum(log(m0$cpo$cpo)), -sum(log(m1$cpo$cpo)))
+  res$cpo_failures <- ifelse(res$modelo == "NB",
+                             sum(m0$cpo$failure > 0), sum(m1$cpo$failure > 0))
   res$moran_I <- ifelse(res$modelo == "NB", mr0["I"], mr1["I"])
   res$moran_p <- ifelse(res$modelo == "NB", mr0["p"], mr1["p"])
   res$size    <- ifelse(res$modelo == "NB", m0$summary.hyperpar[1, "mean"], hp[1, "mean"])
