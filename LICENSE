@@ -1,0 +1,57 @@
+Este repositorio combina tres tipos de contenido, con licencias distintas.
+
+1. Código (Scripts/: cuadernos de Jupyter y scripts de R) — Licencia MIT
+2. Artículo, presentaciones y figuras (Articulo/, Presentaciones/, Scripts/salidas/) — CC BY 4.0
+3. Datos (Datos/) — términos de cada fuente original
+
+------------------------------------------------------------------------
+1. CÓDIGO — MIT License
+
+Copyright (c) 2026 Emilio Henao Bedoya
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+2. ARTÍCULO, PRESENTACIONES Y FIGURAS — Creative Commons Atribución 4.0
+   Internacional (CC BY 4.0)
+
+Copyright (c) 2026 Emilio Henao Bedoya
+
+Se permite copiar, redistribuir, adaptar y transformar este material para
+cualquier fin, siempre que se dé crédito al autor, se enlace la licencia y se
+indique si se hicieron cambios. Texto completo de la licencia:
+https://creativecommons.org/licenses/by/4.0/legalcode.es
+
+------------------------------------------------------------------------
+3. DATOS
+
+Los datos de Datos/Fuentes originales y Datos/Shapefiles provienen de:
+- Sistema de Información para la Seguridad y la Convivencia (SISC), Alcaldía
+  de Medellín: hurtos a residencia y a personas.
+- Departamento Administrativo Nacional de Estadística (DANE): viviendas y
+  población.
+- Alcaldía de Medellín: cartografía de barrios y estratificación
+  socioeconómica.
+- NOAA (radiancia nocturna VIIRS-DNB) y NDVI satelital, procesados en Google Earth
+  Engine.
+
+Su uso está sujeto a los términos de cada fuente. Las bases de
+Datos/Bases consolidadas son elaboración propia a partir de esas fuentes y se
+distribuyen bajo CC BY 4.0, con la obligación de citar también las fuentes
+originales.

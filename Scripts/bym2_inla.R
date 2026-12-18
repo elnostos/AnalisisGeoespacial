@@ -1,9 +1,9 @@
 # ------------------------------------------------------------------
 # Binomial negativa con efecto espacial BYM2 (INLA), 2018-2020
 # Hurto a residencia por barrio en Medellín.
-# Misma especificación que la NB2 del notebook Analisis_Final_Tutorial:
+# Misma especificación que la NB2 de 03_modelos_globales.ipynb:
 #   hurto_res ~ log_tasa_hurto_per + viirs + estrato_moda + offset(log viviendas)
-# Salidas: Scripts/bym2_out/resumen_bym2.csv, efectos_bym2.csv
+# Salidas: Scripts/salidas/bym2/resumen_bym2.csv, efectos_bym2.csv
 # ------------------------------------------------------------------
 suppressPackageStartupMessages({
   library(sf); library(spdep); library(INLA)
@@ -11,7 +11,7 @@ suppressPackageStartupMessages({
 
 args <- commandArgs(trailingOnly = TRUE)
 ROOT <- if (length(args) > 0) args[1] else "."
-OUT  <- file.path(ROOT, "Scripts", "bym2_out")
+OUT  <- file.path(ROOT, "Scripts", "salidas", "bym2")
 dir.create(OUT, showWarnings = FALSE, recursive = TRUE)
 
 panel <- st_read(file.path(ROOT, "Datos", "Bases consolidadas", "barrios_final.gpkg"), quiet = TRUE)
